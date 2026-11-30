@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/CUDA-NVIDIA-76B900?logo=nvidia&logoColor=white" alt="CUDA NVIDIA" />
 </p>
 
-Super-resolução dos mosaicos Sentinel-2 de 16 dias do Brazil Data Cube (`S2-16D-2`) (FERREIRA et al., 2020), de 10 m para 2,5 m, com o modelo de difusão LDSR-S2 (DONIKE et al., 2025a), na implementação do pacote opensr-model (DONIKE et al., 2025b). O produto é um material de apoio à interpretação visual do Prodes na composição R = B11, G = B08, B = B04.
+Super-resolução dos mosaicos Sentinel-2 de 16 dias do Brazil Data Cube (`S2-16D-2`) (FERREIRA et al., 2020), de 10 m para 2,5 m, com o modelo de difusão LDSR-S2 (DONIKE et al., 2025a), na implementação do pacote opensr-model (DONIKE et al., 2025b). O produto é uma pesquisa experimental não operacional para um possível material de apoio à interpretação visual do Prodes na composição R = B11, G = B08, B = B04.
 
 ## Exemplos
 
@@ -23,23 +23,6 @@ Na escala 1:50.000, as imagens de 10 m e de 2,5 m são praticamente iguais. Os t
 </p>
 
 Na escala 1:10.000, centrada no fragmento de vegetação desmatado entre os dois anos, a imagem de 2,5 m mostra detalhes que a de 10 m não resolve: os sulcos paralelos deixados pela passagem de trator na área aberta, a remoção das copas no interior do fragmento e as árvores isoladas que permaneceram. No Prodes Pantanal, que tem classes de manejo, esse nível de detalhe ajuda a identificar se houve remoção de copas ou passagem de máquinas.
-
-## Uso no Prodes
-
-No Prodes, o desmatamento é mapeado por interpretação visual: o intérprete compara imagens da mesma época em anos consecutivos e delimita apenas os incrementos fora da máscara de desmatamento acumulado (ALMEIDA et al., 2022). A interpretação continua sendo feita sobre as imagens oficiais do projeto. O produto de 2,5 m entra como camada auxiliar, consultada ao lado delas, para:
-
-- conferir limites de polígonos em bordas irregulares ou pouco contrastadas;
-- confirmar cortes pequenos, estradas e árvores remanescentes que, a 10 m, ficam no limite do que se distingue;
-- verificar sinais de manejo, como remoção de copas e passagem de trator, em escalas próximas de 1:10.000;
-- ajudar a separar corte raso de degradação quando a imagem original deixa dúvida.
-
-Em escalas de mapeamento como 1:50.000, o ganho é pequeno, e as imagens atuais seguem suficientes.
-
-Ele não deve ser usado como fonte única do mapeamento, pelos motivos abaixo:
-
-- A super-resolução não acrescenta informação ao dado de 10 m. O modelo reconstrói o detalhe mais provável para cada textura, e esse detalhe pode não corresponder ao terreno. Em caso de divergência, vale a imagem original.
-- A B11 (canal vermelho da composição) é uma banda de 20 m, e o detalhe dela a 2,5 m vem das bandas de 10 m (ver 3.4). A cor representa a resposta do SWIR, mas o contorno vem do visível e do infravermelho próximo.
-- Nuvens e sombras residuais dos mosaicos de 16 dias passam para o produto de 2,5 m sem correção.
 
 ## 1. Instalação
 
