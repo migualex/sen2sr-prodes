@@ -10,19 +10,19 @@ Super-resolução dos mosaicos Sentinel-2 de 16 dias do Brazil Data Cube (`S2-16
 
 ## Exemplos
 
-Pantanal, tile 018023, mosaicos de 28/07/2025 e 28/07/2026, na composição Prodes (R = B11, G = B08, B = B04). Em cada ano, as imagens de 10 m e de 2,5 m usam o mesmo realce (percentis de 2 a 98% da imagem de 10 m). As escalas valem para as figuras em tamanho original, com cada painel de 400 pixels (10,16 cm).
+Pantanal, tile 020026, em torno do ponto -19,814949, -56,457659, mosaicos de 28/07/2025 e 28/07/2026, na composição Prodes (R = B11, G = B08, B = B04). As quatro imagens usam o mesmo realce linear, o mesmo da composição Prodes de 10 m. As escalas valem para as figuras em tamanho original, com cada painel de 800 pixels a 200 dpi (10,16 cm).
 
 <p align="center">
-  <img src="docs/exemplo_escala_50000.png" width="100%" alt="Escala 1:50.000: imagens de 10 m e de 2,5 m de 2025 e 2026" />
+  <img src="docs/exemplo_escala_50000.png" width="100%" alt="Escala 1:50.000: imagens de 10 m e de 2,5 m de 2025 e 2026, tile 020026" />
 </p>
 
-Na escala 1:50.000, as imagens de 10 m e de 2,5 m são praticamente iguais. Os talhões, os remanescentes de vegetação e o desmatamento entre 2025 e 2026 são identificados da mesma forma nas duas resoluções.
+Na escala 1:50.000, as imagens de 10 m e de 2,5 m são praticamente iguais. A vegetação arbórea de 2025 e as áreas abertas em 2026 são identificadas da mesma forma nas duas resoluções. O quadro amarelo marca a área mostrada em 1:10.000.
 
 <p align="center">
-  <img src="docs/exemplo_escala_10000.png" width="100%" alt="Escala 1:10.000: remoção das copas e passagem de máquina vistas a 10 m e a 2,5 m" />
+  <img src="docs/exemplo_escala_10000.png" width="100%" alt="Escala 1:10.000: remoção de árvores entre 2025 e 2026 vista a 10 m e a 2,5 m" />
 </p>
 
-Na escala 1:10.000, centrada no fragmento de vegetação desmatado entre os dois anos, a imagem de 2,5 m mostra detalhes que a de 10 m não resolve: os sulcos paralelos deixados pela passagem de trator na área aberta, a remoção das copas no interior do fragmento e as árvores isoladas que permaneceram. No Prodes Pantanal, que tem classes de manejo, esse nível de detalhe ajuda a identificar se houve remoção de copas ou passagem de máquinas.
+Na escala 1:10.000, a área tinha cobertura arbórea em 2025 e teve a maior parte das árvores removida em 2026. A imagem de 2,5 m mostra detalhes que a de 10 m não resolve: as árvores que permaneceram aparecem individualizadas, enquanto a 10 m viram manchas borradas, e as faixas paralelas deixadas pela passagem de máquinas ficam visíveis. No Prodes Pantanal, que tem classes de manejo, esse nível de detalhe ajuda a identificar se houve remoção de copas ou passagem de máquinas.
 
 ## 1. Instalação
 
