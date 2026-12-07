@@ -16,7 +16,7 @@ Pantanal, tile 020026, em torno do ponto -19,814949, -56,457659, mosaicos de 28/
   <img src="docs/exemplo_escala_50000.png" width="100%" alt="Escala 1:50.000: imagens de 10 m e de 2,5 m de 2025 e 2026, tile 020026" />
 </p>
 
-Na escala 1:50.000, as imagens de 10 m e de 2,5 m são praticamente iguais. A vegetação arbórea de 2025 e as áreas abertas em 2026 são identificadas da mesma forma nas duas resoluções. O quadro amarelo marca a área mostrada em 1:10.000.
+Na escala 1:50.000, as imagens de 10 m e de 2,5 m são praticamente iguais. A vegetação arbórea de 2025 e as áreas abertas em 2026 são identificadas da mesma forma nas duas resoluções. O quadro tracejado branco marca a área mostrada em 1:10.000.
 
 <p align="center">
   <img src="docs/exemplo_escala_10000.png" width="100%" alt="Escala 1:10.000: remoção de árvores entre 2025 e 2026 vista a 10 m e a 2,5 m" />
