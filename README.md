@@ -117,13 +117,13 @@ gdaladdo -ro -r average --config COMPRESS_OVERVIEW ZSTD --config PREDICTOR_OVERV
 
 ## Referências
 
-ALMEIDA, C. A.; MAURANO, L. E. P.; VALERIANO, D. M.; CÂMARA, G.; VINHAS, L.; MOTTA, M.; GOMES, A. R.; MONTEIRO, A. M. V.; SOUZA, A. A. A.; MESSIAS, C. G.; RENNÓ, C. D.; ADAMI, M.; ESCADA, M. I. S.; SOLER, L. S.; AMARAL, S. **Metodologia utilizada nos sistemas PRODES e DETER – 2ª edição (atualizada)**. 2. ed. São José dos Campos: INPE, 2022. 47 p. Disponível em: http://urlib.net/ibi/8JMKD3MGP3W34T/47GAF6S.
+ALMEIDA, C. A.; MAURANO, L. E. P.; VALERIANO, D. M.; CÂMARA, G.; VINHAS, L.; MOTTA, M.; GOMES, A. R.; MONTEIRO, A. M. V.; SOUZA, A. A. A.; MESSIAS, C. G.; RENNÓ, C. D.; ADAMI, M.; ESCADA, M. I. S.; SOLER, L. S.; AMARAL, S. **Metodologia utilizada nos sistemas PRODES e DETER – 2ª edição (atualizada)**. 2. ed. São José dos Campos: INPE, 2022. 47 p. Disponível em: http<span>://</span>urlib.net/ibi/8JMKD3MGP3W34T/47GAF6S.
 
 DONIKE, S.; AYBAR, C.; GÓMEZ-CHOVA, L.; KALAITZIS, F. Trustworthy super-resolution of multispectral Sentinel-2 imagery with latent diffusion. **IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing**, v. 18, p. 6940-6952, 2025a. DOI: 10.1109/JSTARS.2025.3542220.
 
-DONIKE, S.; AYBAR, C.; GÓMEZ-CHOVA, L.; KALAITZIS, F. **opensr-model**: ESA OpenSR diffusion model package for super-resolution of Sentinel-2 imagery. Versão 1.0.8. 2025b. Disponível em: https://github.com/ESAOpenSR/opensr-model.
+DONIKE, S.; AYBAR, C.; GÓMEZ-CHOVA, L.; KALAITZIS, F. **opensr-model**: ESA OpenSR diffusion model package for super-resolution of Sentinel-2 imagery. Versão 1.0.8. 2025b. Disponível em: https<span>://</span>github.com/ESAOpenSR/opensr-model.
 
-ESA OPENSR. **SEN2SR**: super-resolution of Sentinel-2 imagery to 2.5 m. 2025. Disponível em: https://github.com/ESAOpenSR/sen2sr.
+ESA OPENSR. **SEN2SR**: super-resolution of Sentinel-2 imagery to 2.5 m. 2025. Disponível em: https<span>://</span>github.com/ESAOpenSR/sen2sr.
 
 FERREIRA, K. R. et al. Earth observation data cubes for Brazil: requirements, methodology and products. **Remote Sensing**, v. 12, n. 24, 4033, 2020. DOI: 10.3390/rs12244033.
 
